@@ -1,0 +1,35 @@
+cells:
+- id: H110-positive
+  path: fixtures/rule-probes/devgating/h110-positive.diff
+  expect_fire:
+  - H110
+- id: H111-positive
+  path: fixtures/rule-probes/devgating/h111-positive.diff
+  expect_fire:
+  - H111
+- id: H112-positive
+  path: fixtures/rule-probes/devgating/h112-positive.diff
+  expect_fire:
+  - H112
+- id: H113-positive
+  path: fixtures/rule-probes/devgating/h113-positive.diff
+  expect_fire:
+  - H113
+- id: H114-positive
+  path: fixtures/rule-probes/devgating/h114-positive.diff
+  expect_fire:
+  - H114
+- id: H116-positive
+  path: fixtures/rule-probes/devgating/h116-positive.diff
+  expect_fire:
+  - H116
+- id: H117-positive
+  path: fixtures/rule-probes/devgating/h117-positive.diff
+  expect_fire:
+  - H117
+- id: H110-negative
+  path: fixtures/rule-probes/devgating/benign-guard.diff
+  expect_absent:
+  - H110
+  - H114
+  - H116

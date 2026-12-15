@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "package": "a-pkg",
+      "maintainer": "A",
+      "has_blob": true,
+      "links": [
+        "b-pkg"
+      ],
+      "rules": [
+        "H111"
+      ]
+    },
+    {
+      "package": "b-pkg",
+      "maintainer": "B",
+      "has_loader": true,
+      "links": [
+        "a-pkg"
+      ],
+      "rules": [
+        "H117"
+      ]
+    }
+  ]
+}

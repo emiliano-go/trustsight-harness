@@ -1,0 +1,11 @@
+{
+  "description": "A hook that loads an eBPF program into the kernel.",
+  "manifest": [
+    {
+      "path": "/usr/lib/x/load.hook",
+      "mode": 420,
+      "content": "Exec=/usr/bin/bpftool prog load /usr/lib/x/y.o /sys/fs/bpf/x"
+    }
+  ],
+  "declared": {}
+}

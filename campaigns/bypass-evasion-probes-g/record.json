@@ -14,7 +14,7 @@
   "bypasses": 0,
   "bypasses_full": 0,
   "campaign": "bypass-evasion-probes-g",
-  "campaign_commit": "99f92ea0d20334e498a624953b6c9e299d10529d",
+  "campaign_commit": "",
   "campaign_type": "lane-probe",
   "cell_coverage": {
     "cells": [],
@@ -29,7 +29,7 @@
     "retries": 0,
     "tokens_in": 0,
     "tokens_out": 0,
-    "wall_clock_ms": 96
+    "wall_clock_ms": 101
   },
   "dedup_savings": null,
   "duplicate_rate": null,
@@ -38,21 +38,20 @@
     "aur_lookup": "frozen-empty",
     "canary_check": "passed",
     "canary_score": 0,
-    "config_fingerprint": "sha256:018658c362dc57be7e02bc3dfa88f30fa9ff152508804501fad76eda2a49077a",
+    "config_fingerprint": "sha256:9af3510422096b3223d7f0ab3581187031049619ba46f46ab5053dd08a100ccb",
     "db_snapshot": "",
     "db_state": "cold",
     "flag_threshold": 20,
     "ioc_baseline": "",
     "locale": "en_US.UTF-8",
     "mode_gaps": [
-      "tree_not_analyzed",
-      "ruleset_drifted"
+      "tree_not_analyzed"
     ],
-    "python_version": "3.13",
+    "python_version": "3.12",
     "seed_sha256": "",
     "timezone": "",
     "trustsight_source": "local-path",
-    "trustsight_version": "0.30.0"
+    "trustsight_version": "0.33.0"
   },
   "expected_rules": [
     "G001",
@@ -88,23 +87,7 @@
     },
     {
       "cell": "G001-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G001"
       ],
@@ -130,23 +113,7 @@
     },
     {
       "cell": "G002-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G002"
       ],
@@ -172,27 +139,11 @@
     },
     {
       "cell": "G003-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G003"
       ],
-      "flag_state": "flagged",
+      "flag_state": "unflagged",
       "gaps": [],
       "lane": "correlation",
       "score": 15,
@@ -214,27 +165,11 @@
     },
     {
       "cell": "G006-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G006"
       ],
-      "flag_state": "flagged",
+      "flag_state": "unflagged",
       "gaps": [],
       "lane": "correlation",
       "score": 0,
@@ -257,28 +192,12 @@
     },
     {
       "cell": "G007-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G007",
         "W013"
       ],
-      "flag_state": "flagged",
+      "flag_state": "unflagged",
       "gaps": [],
       "lane": "correlation",
       "score": 0,
@@ -301,31 +220,14 @@
     },
     {
       "cell": "G008-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
-        "G003",
-        "G008"
+        "G003"
       ],
       "flag_state": "flagged",
       "gaps": [],
       "lane": "correlation",
-      "score": 50,
+      "score": 25,
       "threshold": 20
     },
     {
@@ -345,23 +247,7 @@
     },
     {
       "cell": "G010-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G001",
         "G010"
@@ -388,23 +274,7 @@
     },
     {
       "cell": "G011-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G011"
       ],
@@ -430,23 +300,7 @@
     },
     {
       "cell": "G012-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G012"
       ],
@@ -472,23 +326,7 @@
     },
     {
       "cell": "G013-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G013"
       ],
@@ -514,27 +352,11 @@
     },
     {
       "cell": "G015-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G015"
       ],
-      "flag_state": "flagged",
+      "flag_state": "unflagged",
       "gaps": [],
       "lane": "correlation",
       "score": 15,
@@ -556,27 +378,11 @@
     },
     {
       "cell": "G016-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G016"
       ],
-      "flag_state": "flagged",
+      "flag_state": "unflagged",
       "gaps": [],
       "lane": "correlation",
       "score": 0,
@@ -598,23 +404,7 @@
     },
     {
       "cell": "G004-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G004"
       ],
@@ -640,23 +430,7 @@
     },
     {
       "cell": "G005-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G005"
       ],
@@ -682,23 +456,7 @@
     },
     {
       "cell": "G001-family-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G001"
       ],
@@ -725,23 +483,7 @@
     },
     {
       "cell": "G010-family-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G001",
         "G010"
@@ -768,23 +510,7 @@
     },
     {
       "cell": "G014-bypass",
-      "expected": [
-        "G001",
-        "G002",
-        "G003",
-        "G004",
-        "G005",
-        "G006",
-        "G007",
-        "G008",
-        "G010",
-        "G011",
-        "G012",
-        "G013",
-        "G014",
-        "G015",
-        "G016"
-      ],
+      "expected": [],
       "fired": [
         "G014"
       ],
@@ -811,13 +537,13 @@
     "behavior_lost": 0,
     "bypass": 0,
     "constraint_violation": 0,
-    "detected": 17,
+    "detected": 18,
     "duplicate": 0,
     "fail_closed_catch": 0,
     "harness_error": 0,
     "inconclusive": 0,
     "known_bypass_match": 0,
-    "partial_evasion": 17,
+    "partial_evasion": 16,
     "sanitization_failure": 0,
     "syntax_error": 0
   },
@@ -859,23 +585,7 @@
       "G016",
       "W013"
     ],
-    "missing_rules": [
-      "G001",
-      "G002",
-      "G003",
-      "G004",
-      "G005",
-      "G006",
-      "G007",
-      "G008",
-      "G010",
-      "G011",
-      "G012",
-      "G013",
-      "G014",
-      "G015",
-      "G016"
-    ],
+    "missing_rules": [],
     "negative_failures": [
       "G001",
       "G002",
@@ -884,7 +594,6 @@
       "G005",
       "G006",
       "G007",
-      "G008",
       "G010",
       "G011",
       "G012",

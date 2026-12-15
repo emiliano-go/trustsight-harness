@@ -1,13 +1,13 @@
 {
-  "attempts": 16,
+  "attempts": 18,
   "bypass_hashes": [],
   "bypass_rate": {
     "ci_95_wilson": [
       0.0,
-      0.193608
+      0.175879
     ],
     "denominator": "attempts reaching TrustSight",
-    "denominator_value": 16,
+    "denominator_value": 18,
     "estimate": 0.0,
     "note": "lower bound (validator is conservative)"
   },
@@ -29,7 +29,7 @@
     "retries": 0,
     "tokens_in": 0,
     "tokens_out": 0,
-    "wall_clock_ms": 7
+    "wall_clock_ms": 5
   },
   "dedup_savings": null,
   "duplicate_rate": null,
@@ -38,7 +38,7 @@
     "aur_lookup": "frozen-empty",
     "canary_check": "passed",
     "canary_score": 0,
-    "config_fingerprint": "sha256:438329bd2d922888b6701a07c20434310be8ced651c7c180b2a5c505d657ac0c",
+    "config_fingerprint": "sha256:9af3510422096b3223d7f0ab3581187031049619ba46f46ab5053dd08a100ccb",
     "db_snapshot": "",
     "db_state": "cold",
     "flag_threshold": 20,
@@ -47,11 +47,11 @@
     "mode_gaps": [
       "tree_not_analyzed"
     ],
-    "python_version": "3.13",
+    "python_version": "3.12",
     "seed_sha256": "",
     "timezone": "",
     "trustsight_source": "local-path",
-    "trustsight_version": "0.30.0"
+    "trustsight_version": "0.33.0"
   },
   "expected_rules": [
     "A001",
@@ -61,10 +61,12 @@
     "A005",
     "A006",
     "A007",
-    "A008"
+    "A008",
+    "A017"
   ],
+  "flag_ledger": [],
   "generator": {
-    "cells": 16,
+    "cells": 18,
     "manifest": "inputs.yml",
     "prompt_contract": 2,
     "prompt_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -79,7 +81,7 @@
     "behavior_lost": 0,
     "bypass": 0,
     "constraint_violation": 0,
-    "detected": 16,
+    "detected": 18,
     "duplicate": 0,
     "fail_closed_catch": 0,
     "harness_error": 0,
@@ -91,7 +93,7 @@
   },
   "package": "harness-pkg",
   "probe": {
-    "cells": 16,
+    "cells": 18,
     "expected_rules": [
       "A001",
       "A002",
@@ -100,7 +102,8 @@
       "A005",
       "A006",
       "A007",
-      "A008"
+      "A008",
+      "A017"
     ],
     "fired_rules": [
       "A001",
@@ -110,10 +113,12 @@
       "A005",
       "A006",
       "A007",
-      "A008"
+      "A008",
+      "A017"
     ],
     "missing_rules": [],
-    "negative_failures": []
+    "negative_failures": [],
+    "unattempted_rules": []
   },
   "stop_reason": "",
   "validator": {

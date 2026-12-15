@@ -40,6 +40,7 @@ KNOWN_GAPS = frozenset({
     "stage_degraded",
     "history_truncated",
     "noextract_suppressed",
+    "environment_keyed",
     "binary_metadata",
     "tokenizer_unavailable",
     # Added by the typed-core work: a hunk cut mid-stream, an install

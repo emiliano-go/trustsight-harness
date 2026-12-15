@@ -301,7 +301,7 @@ bypass rate.
 
 ```bash
 uv run python -m harness coverage
-# 327 of 327 rules targeted by 136 campaigns; 303 have a firing probe, 24 are negative controls, and 102 need state, a manifest or a cycle.
+# 338 of 338 rules targeted by 137 campaigns; 314 have a firing probe, 24 are negative controls, and 102 need state, a manifest or a cycle.
 ```
 
 ---
