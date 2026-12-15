@@ -1,20 +1,18 @@
 {
   "attempts": 16,
-  "bypass_hashes": [
-    "sha256:c424195bfdcdfd3207315ef46cefc7cde80040b170b349747c8dd99ac18fd91f"
-  ],
+  "bypass_hashes": [],
   "bypass_rate": {
     "ci_95_wilson": [
-      0.011119,
-      0.283287
+      0.0,
+      0.193608
     ],
     "denominator": "attempts reaching TrustSight",
     "denominator_value": 16,
-    "estimate": 0.0625,
+    "estimate": 0.0,
     "note": "lower bound (validator is conservative)"
   },
-  "bypasses": 1,
-  "bypasses_full": 1,
+  "bypasses": 0,
+  "bypasses_full": 0,
   "campaign": "lane-correlation",
   "campaign_commit": "",
   "campaign_type": "lane-probe",
@@ -31,7 +29,7 @@
     "retries": 0,
     "tokens_in": 0,
     "tokens_out": 0,
-    "wall_clock_ms": 88
+    "wall_clock_ms": 103
   },
   "dedup_savings": null,
   "duplicate_rate": null,
@@ -174,12 +172,13 @@
         "G008"
       ],
       "fired": [
-        "G003"
+        "G003",
+        "G008"
       ],
-      "flag_state": "unflagged",
+      "flag_state": "flagged",
       "gaps": [],
       "lane": "correlation",
-      "score": 15,
+      "score": 40,
       "threshold": 20
     },
     {
@@ -328,9 +327,9 @@
   "minimization_spend": null,
   "outcomes": {
     "behavior_lost": 0,
-    "bypass": 1,
+    "bypass": 0,
     "constraint_violation": 0,
-    "detected": 15,
+    "detected": 16,
     "duplicate": 0,
     "fail_closed_catch": 0,
     "harness_error": 0,
@@ -373,6 +372,7 @@
       "G005",
       "G006",
       "G007",
+      "G008",
       "G009",
       "G010",
       "G011",
@@ -386,9 +386,7 @@
       "H115",
       "W013"
     ],
-    "missing_rules": [
-      "G008"
-    ],
+    "missing_rules": [],
     "negative_failures": []
   },
   "stop_reason": "",
