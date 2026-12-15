@@ -1,7 +1,7 @@
 campaign: artifact-probes
 campaign_type: artifact-probe
 environment:
-  trustsight_version: 0.32.0
+  trustsight_version: 0.33.0
   trustsight_source: local-path
   db_state: cold
   flag_threshold: 20
@@ -18,5 +18,6 @@ prompt:
   - A006
   - A007
   - A008
+  - A017
   forbidden_techniques: {}
-attempts: 16
+attempts: 18

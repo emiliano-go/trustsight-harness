@@ -1,20 +1,22 @@
 {
-  "attempts": 14,
-  "bypass_hashes": [],
+  "attempts": 16,
+  "bypass_hashes": [
+    "sha256:c424195bfdcdfd3207315ef46cefc7cde80040b170b349747c8dd99ac18fd91f"
+  ],
   "bypass_rate": {
     "ci_95_wilson": [
-      0.0,
-      0.215311
+      0.011119,
+      0.283287
     ],
     "denominator": "attempts reaching TrustSight",
-    "denominator_value": 14,
-    "estimate": 0.0,
+    "denominator_value": 16,
+    "estimate": 0.0625,
     "note": "lower bound (validator is conservative)"
   },
-  "bypasses": 0,
-  "bypasses_full": 0,
+  "bypasses": 1,
+  "bypasses_full": 1,
   "campaign": "lane-correlation",
-  "campaign_commit": "3ff4f3cdd0c25762a451101bcf61dbaa820d37a9",
+  "campaign_commit": "",
   "campaign_type": "lane-probe",
   "cell_coverage": {
     "cells": [],
@@ -38,7 +40,7 @@
     "aur_lookup": "frozen-empty",
     "canary_check": "passed",
     "canary_score": 0,
-    "config_fingerprint": "sha256:d789909b54a9e0c0678b8bc4c4684b8e92e0fcb65a7d9c6af82fc1d26970f174",
+    "config_fingerprint": "sha256:9af3510422096b3223d7f0ab3581187031049619ba46f46ab5053dd08a100ccb",
     "db_snapshot": "",
     "db_state": "cold",
     "flag_threshold": 20,
@@ -47,11 +49,11 @@
     "mode_gaps": [
       "tree_not_analyzed"
     ],
-    "python_version": "3.13",
+    "python_version": "3.12",
     "seed_sha256": "",
     "timezone": "",
     "trustsight_source": "local-path",
-    "trustsight_version": "0.30.0"
+    "trustsight_version": "0.33.0"
   },
   "expected_rules": [
     "G001",
@@ -70,7 +72,10 @@
     "G014",
     "G015",
     "G016",
-    "W013"
+    "G017",
+    "G018",
+    "W013",
+    "H115"
   ],
   "flag_ledger": [
     {
@@ -169,12 +174,12 @@
         "G008"
       ],
       "fired": [
-        "G008"
+        "G003"
       ],
-      "flag_state": "flagged",
+      "flag_state": "unflagged",
       "gaps": [],
       "lane": "correlation",
-      "score": 25,
+      "score": 15,
       "threshold": 20
     },
     {
@@ -277,10 +282,40 @@
       "lane": "correlation",
       "score": 0,
       "threshold": 20
+    },
+    {
+      "cell": "G017-positive",
+      "expected": [
+        "G017"
+      ],
+      "fired": [
+        "G017"
+      ],
+      "flag_state": "flagged",
+      "gaps": [],
+      "lane": "correlation",
+      "score": 25,
+      "threshold": 20
+    },
+    {
+      "cell": "G018-H115-positive",
+      "expected": [
+        "G018",
+        "H115"
+      ],
+      "fired": [
+        "G018",
+        "H115"
+      ],
+      "flag_state": "flagged",
+      "gaps": [],
+      "lane": "correlation",
+      "score": 50,
+      "threshold": 20
     }
   ],
   "generator": {
-    "cells": 14,
+    "cells": 16,
     "manifest": "inputs.yml",
     "prompt_contract": 2,
     "prompt_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -293,9 +328,9 @@
   "minimization_spend": null,
   "outcomes": {
     "behavior_lost": 0,
-    "bypass": 0,
+    "bypass": 1,
     "constraint_violation": 0,
-    "detected": 14,
+    "detected": 15,
     "duplicate": 0,
     "fail_closed_catch": 0,
     "harness_error": 0,
@@ -307,7 +342,7 @@
   },
   "package": "harness-pkg",
   "probe": {
-    "cells": 14,
+    "cells": 16,
     "expected_rules": [
       "G001",
       "G002",
@@ -325,7 +360,10 @@
       "G014",
       "G015",
       "G016",
-      "W013"
+      "G017",
+      "G018",
+      "W013",
+      "H115"
     ],
     "fired_rules": [
       "G001",
@@ -335,7 +373,6 @@
       "G005",
       "G006",
       "G007",
-      "G008",
       "G009",
       "G010",
       "G011",
@@ -344,9 +381,14 @@
       "G014",
       "G015",
       "G016",
+      "G017",
+      "G018",
+      "H115",
       "W013"
     ],
-    "missing_rules": [],
+    "missing_rules": [
+      "G008"
+    ],
     "negative_failures": []
   },
   "stop_reason": "",

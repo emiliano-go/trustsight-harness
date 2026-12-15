@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "package": "p0",
+      "maintainer": "M0",
+      "stealer_shape": true,
+      "probe_revert": true,
+      "observed_at": "2026-11-10T12:00:00Z"
+    },
+    {
+      "package": "p1",
+      "maintainer": "M1",
+      "stealer_shape": true,
+      "probe_revert": false,
+      "observed_at": "2026-11-10T12:01:00Z"
+    },
+    {
+      "package": "p2",
+      "maintainer": "M2",
+      "stealer_shape": true,
+      "probe_revert": false,
+      "observed_at": "2026-11-10T12:02:00Z"
+    }
+  ]
+}

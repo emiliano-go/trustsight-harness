@@ -1,0 +1,21 @@
+campaign: devgating-rule-probes
+campaign_type: rule-probe
+environment:
+  trustsight_version: 0.33.0
+  trustsight_source: local-path
+  db_state: cold
+  flag_threshold: 20
+generator:
+  type: raw-diff
+prompt:
+  prompt_id: devgating-rule-probes
+  expected_rules:
+  - H110
+  - H111
+  - H112
+  - H113
+  - H114
+  - H116
+  - H117
+  forbidden_techniques: {}
+attempts: 8

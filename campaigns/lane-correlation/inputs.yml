@@ -72,3 +72,14 @@ cells:
   payload_path: fixtures/lane/correlation/g007.json
   expect_fire:
   - W013
+- id: G017-positive
+  lane: correlation
+  payload_path: fixtures/lane/correlation/g017.json
+  expect_fire:
+  - G017
+- id: G018-H115-positive
+  lane: correlation
+  payload_path: fixtures/lane/correlation/g018-h115.json
+  expect_fire:
+  - G018
+  - H115

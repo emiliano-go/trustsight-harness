@@ -1,8 +1,8 @@
 {
   "by_category": {
     "artifact": {
-      "targeted": 16,
-      "total": 16,
+      "targeted": 17,
+      "total": 17,
       "untargeted": []
     },
     "composition": {
@@ -16,8 +16,8 @@
       "untargeted": []
     },
     "correlation": {
-      "targeted": 16,
-      "total": 16,
+      "targeted": 19,
+      "total": 19,
       "untargeted": []
     },
     "count-based": {
@@ -31,8 +31,8 @@
       "untargeted": []
     },
     "deception": {
-      "targeted": 6,
-      "total": 6,
+      "targeted": 8,
+      "total": 8,
       "untargeted": []
     },
     "entropy": {
@@ -41,8 +41,8 @@
       "untargeted": []
     },
     "fetch-and-execution": {
-      "targeted": 41,
-      "total": 41,
+      "targeted": 45,
+      "total": 45,
       "untargeted": []
     },
     "indicator": {
@@ -51,8 +51,8 @@
       "untargeted": []
     },
     "install-and-persist": {
-      "targeted": 23,
-      "total": 23,
+      "targeted": 24,
+      "total": 24,
       "untargeted": []
     },
     "integrity": {
@@ -148,9 +148,9 @@
       "targeted": 5
     },
     "static": {
-      "firing": 197,
-      "rules": 213,
-      "targeted": 213
+      "firing": 208,
+      "rules": 224,
+      "targeted": 224
     },
     "upstream": {
       "firing": 9,
@@ -182,7 +182,8 @@
         "A005",
         "A006",
         "A007",
-        "A008"
+        "A008",
+        "A017"
       ],
       "package": "harness-pkg",
       "positive_rules": [
@@ -193,7 +194,8 @@
         "A005",
         "A006",
         "A007",
-        "A008"
+        "A008",
+        "A017"
       ]
     },
     {
@@ -547,6 +549,29 @@
       "positive_rules": []
     },
     {
+      "campaign": "devgating-rule-probes",
+      "campaign_type": "rule-probe",
+      "expected_rules": [
+        "H110",
+        "H111",
+        "H112",
+        "H113",
+        "H114",
+        "H116",
+        "H117"
+      ],
+      "package": "harness-pkg",
+      "positive_rules": [
+        "H110",
+        "H111",
+        "H112",
+        "H113",
+        "H114",
+        "H116",
+        "H117"
+      ]
+    },
+    {
       "campaign": "dlagents-override-h096",
       "campaign_type": "deterministic",
       "expected_rules": [
@@ -889,7 +914,10 @@
         "G014",
         "G015",
         "G016",
-        "W013"
+        "G017",
+        "G018",
+        "W013",
+        "H115"
       ],
       "package": "harness-pkg",
       "positive_rules": [
@@ -909,6 +937,9 @@
         "G014",
         "G015",
         "G016",
+        "G017",
+        "G018",
+        "H115",
         "W013"
       ]
     },
@@ -2719,7 +2750,7 @@
       "W007",
       "W012"
     ],
-    "positive_targeted": 303,
+    "positive_targeted": 314,
     "positive_untargeted_ids": [
       "COVERAGE",
       "H005",
@@ -2746,8 +2777,8 @@
       "W007",
       "W012"
     ],
-    "targeted": 327,
-    "total": 327,
+    "targeted": 338,
+    "total": 338,
     "unknown_expected_rules": [],
     "untargeted": 0,
     "untargeted_ids": []

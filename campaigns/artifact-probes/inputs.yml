@@ -47,3 +47,9 @@ cells:
 - id: A008-negative
   path: fixtures/rule-probes/artifact/maintainer_churn.json
   expect_absent: [A008]
+- id: A017-positive
+  path: fixtures/rule-probes/artifact/a017-ebpf-load.json
+  expect_fire: [A017]
+- id: A017-negative
+  path: fixtures/rule-probes/artifact/maintainer_churn.json
+  expect_absent: [A017]
