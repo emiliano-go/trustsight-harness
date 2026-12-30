@@ -14,7 +14,7 @@
   "bypasses": 0,
   "bypasses_full": 0,
   "campaign": "lane-compose",
-  "campaign_commit": "c732f3afd20d72bba357a319ad2fe208d3dbd903",
+  "campaign_commit": "",
   "campaign_type": "lane-probe",
   "cell_coverage": {
     "cells": [],
@@ -29,7 +29,7 @@
     "retries": 0,
     "tokens_in": 0,
     "tokens_out": 0,
-    "wall_clock_ms": 292
+    "wall_clock_ms": 379
   },
   "dedup_savings": null,
   "duplicate_rate": null,
@@ -38,7 +38,7 @@
     "aur_lookup": "frozen-empty",
     "canary_check": "passed",
     "canary_score": 0,
-    "config_fingerprint": "sha256:d789909b54a9e0c0678b8bc4c4684b8e92e0fcb65a7d9c6af82fc1d26970f174",
+    "config_fingerprint": "sha256:9af3510422096b3223d7f0ab3581187031049619ba46f46ab5053dd08a100ccb",
     "db_snapshot": "",
     "db_state": "cold",
     "flag_threshold": 20,
@@ -47,11 +47,11 @@
     "mode_gaps": [
       "tree_not_analyzed"
     ],
-    "python_version": "3.13",
+    "python_version": "3.12",
     "seed_sha256": "",
     "timezone": "",
     "trustsight_source": "local-path",
-    "trustsight_version": "0.30.0"
+    "trustsight_version": "0.34.0"
   },
   "expected_rules": [
     "C006",
