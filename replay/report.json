@@ -58,9 +58,6 @@
       ],
       "fired": [
         "COVERAGE",
-        "H027",
-        "H049",
-        "M002",
         "P001",
         "P008",
         "T002",
@@ -69,13 +66,13 @@
       ],
       "kind": "over_threshold",
       "missed": [
-        "H020"
+        "H020",
+        "H027",
+        "H049",
+        "M002"
       ],
       "package": "your-szu-life-git",
       "reproduced": [
-        "H027",
-        "H049",
-        "M002",
         "W011",
         "W012"
       ],
@@ -104,7 +101,7 @@
         "X002"
       ],
       "fired": [
-        "C036",
+        "C002",
         "COVERAGE",
         "D005",
         "H015",
@@ -209,8 +206,6 @@
       "fired": [
         "C011",
         "H027",
-        "H049",
-        "M002",
         "M003",
         "NOVELTY",
         "P001",
@@ -247,8 +242,6 @@
       "fired": [
         "C011",
         "H027",
-        "H049",
-        "M002",
         "M003",
         "NOVELTY",
         "P001",
@@ -285,8 +278,6 @@
       "fired": [
         "C011",
         "H027",
-        "H049",
-        "M002",
         "M003",
         "NOVELTY",
         "P001",
@@ -323,8 +314,6 @@
       "fired": [
         "C011",
         "H027",
-        "H049",
-        "M002",
         "M003",
         "NOVELTY",
         "P001",
@@ -369,7 +358,6 @@
         "C005",
         "C011",
         "H027",
-        "H049",
         "M002",
         "NOVELTY",
         "P006",
@@ -383,6 +371,7 @@
       "missed": [
         "G007",
         "H020",
+        "H049",
         "W013"
       ],
       "package": "flclash-myflavor-bin",
@@ -390,7 +379,6 @@
         "C005",
         "C011",
         "H027",
-        "H049",
         "M002",
         "W011",
         "W012"
@@ -417,8 +405,6 @@
       "fired": [
         "C011",
         "H027",
-        "H049",
-        "M002",
         "M003",
         "NOVELTY",
         "P001",
@@ -459,8 +445,6 @@
       "fired": [
         "C011",
         "H027",
-        "H049",
-        "M002",
         "M003",
         "NOVELTY",
         "P001",
@@ -505,7 +489,6 @@
         "C011",
         "COVERAGE",
         "H027",
-        "H049",
         "M002",
         "NOVELTY",
         "P001",
@@ -556,6 +539,7 @@
         "H015",
         "H027",
         "H037",
+        "H098",
         "H100",
         "NOVELTY",
         "P001",
@@ -671,7 +655,6 @@
         "H015",
         "H027",
         "H064",
-        "H098",
         "NOVELTY",
         "P001",
         "T002",
@@ -682,7 +665,8 @@
       ],
       "kind": "over_threshold",
       "missed": [
-        "H020"
+        "H020",
+        "H098"
       ],
       "package": "cardwire",
       "reproduced": [
@@ -690,7 +674,6 @@
         "H015",
         "H027",
         "H064",
-        "H098",
         "U013",
         "W011",
         "W012"
@@ -725,7 +708,6 @@
         "D004",
         "H027",
         "H064",
-        "H098",
         "NOVELTY",
         "P001",
         "P009",
@@ -736,14 +718,14 @@
       ],
       "kind": "over_threshold",
       "missed": [
-        "H020"
+        "H020",
+        "H098"
       ],
       "package": "cardwire-bin",
       "reproduced": [
         "D004",
         "H027",
         "H064",
-        "H098",
         "W011",
         "W012",
         "W014"
@@ -1087,15 +1069,20 @@
   ],
   "summary": {
     "by_gap": {
+      "assembly": 4,
       "campaign": 8,
+      "longitudinal": 2,
       "other": 26,
       "pure": 1,
       "upstream": 6
     },
     "by_lane": {
+      "compose": 2,
       "correlation": 4,
+      "cycle": 2,
+      "meta": 1,
       "project": 20,
-      "static": 17
+      "static": 18
     },
     "by_rule": {
       "C001": 1,
@@ -1103,8 +1090,12 @@
       "G007": 4,
       "H020": 20,
       "H023": 1,
+      "H027": 1,
+      "H049": 2,
       "H064": 1,
       "H089": 1,
+      "H098": 2,
+      "M002": 1,
       "U001": 2,
       "U003": 1,
       "U009": 2,
@@ -1124,19 +1115,18 @@
       "pure": "needs a follow-up call the pipeline makes outside the package entry",
       "upstream": "needs an upstream inventory or the signed federation store"
     },
-    "missed": 41,
-    "rate": 0.6962962962962963,
-    "reproduced": 94,
+    "missed": 47,
+    "rate": 0.6518518518518519,
+    "reproduced": 88,
     "unexpected": {
-      "C002": 1,
-      "C036": 1,
+      "C002": 2,
       "D001": 2,
       "D005": 1,
       "G007": 1,
       "H027": 7,
-      "H049": 7,
+      "H098": 1,
       "H103": 3,
-      "M002": 7,
+      "M002": 1,
       "R007": 1,
       "T002": 23,
       "W011": 4,
