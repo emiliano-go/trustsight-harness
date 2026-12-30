@@ -5,7 +5,8 @@
       "rule_id": "H029"
     },
     {
-      "rule_id": "C012"
+      "rule_id": "H017",
+      "severity": "HIGH"
     }
   ]
 }

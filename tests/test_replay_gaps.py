@@ -68,15 +68,25 @@ def test_campaign_corroboration_reports_g007_and_w013(monkeypatch):
     assert context["campaign_hold"] is True
 
 
-def test_the_naming_cluster_emits_h098_for_two_signals():
+def test_the_naming_cluster_emits_h098_for_two_independent_signals():
     from trustsight.analysis.composition import naming_cluster_annotation
 
     rows = [
-        {"rule_id": "D004", "category": "naming"},
-        {"rule_id": "H064", "category": "composition"},
+        {"rule_id": "H029", "severity": "HIGH"},
+        {"rule_id": "H017", "severity": "HIGH"},
     ]
     finding = naming_cluster_annotation(rows, {})
     assert finding["rule_id"] == "H098"
+
+
+def test_the_naming_cluster_ignores_repeated_identity_rules():
+    from trustsight.analysis.composition import naming_cluster_annotation
+
+    rows = [
+        {"rule_id": "D004", "severity": "HIGH"},
+        {"rule_id": "H064", "severity": "HIGH"},
+    ]
+    assert naming_cluster_annotation(rows, {}) is None
 
 
 def _archive_recipe() -> tuple[str, bytes]:
